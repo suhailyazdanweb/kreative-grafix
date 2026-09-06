@@ -34,7 +34,7 @@ export default function Footer() {
         </div>
         <div className="flex flex-col gap-3">
           <span className="mb-2 text-[10px] uppercase tracking-[.13em] text-[var(--teal)]">Say hello</span>
-          <a className="text-xs text-[#c5cbc6] hover:text-[var(--coral)]" href="mailto:hello@smarttechguide.com">hello@smarttechguide.com</a>
+          <a className="text-xs text-[#c5cbc6] hover:text-[var(--coral)]" href="mailto:yazdan.suhail@gmail.com">yazdan.suhail@gmail.com</a>
           <Link className="text-xs text-[#c5cbc6] hover:text-[var(--coral)]" href="/contact">Start a project ↗</Link>
           <span className="mt-5 text-[10px] uppercase text-[#6f7d77]">Instagram / LinkedIn</span>
         </div>
